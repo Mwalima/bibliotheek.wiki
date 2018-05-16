@@ -11,7 +11,12 @@ run docker form insitd folder
 `docker-compose up
 
 
-goto [Acato biblioteek]
+goto [Acato bibliotheek](http://localhost:8000)
+
+login in menu with 
+  **chris@scotch.io**
+ **awesome**
+
 
 **if you can not insert user**
 `mysql -u root -p

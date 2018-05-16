@@ -8,15 +8,6 @@ go to cd bibliotheek
 
 php artisan serve
 
-
-
-run docker form insitd folder
-`docker-compose build
-
-(drink coffee!!)
-`docker-compose up
-
-
 goto [Acato bibliotheek](http://127.0.0.1:8000/)
 
 login in menu with 

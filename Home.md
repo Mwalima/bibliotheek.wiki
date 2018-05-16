@@ -4,6 +4,12 @@ https://laravel.com/docs/5.6/installation
 
 clone into /var/www/html/
 
+go to cd bibliotheek
+
+php artisan serve
+
+
+
 run docker form insitd folder
 `docker-compose build
 
@@ -11,7 +17,7 @@ run docker form insitd folder
 `docker-compose up
 
 
-goto [Acato bibliotheek](http://localhost:8000)
+goto [Acato bibliotheek](http://127.0.0.1:8000/)
 
 login in menu with 
   **chris@scotch.io**
